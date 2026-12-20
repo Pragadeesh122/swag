@@ -1,0 +1,119 @@
+{
+    "swagger": "2.0",
+    "info": {
+        "description": "This is a sample server Petstore server.",
+        "title": "Swagger Example API",
+        "contact": {},
+        "version": "1.0"
+    },
+    "host": "petstore.swagger.io",
+    "basePath": "/v2",
+    "paths": {
+        "/testapi/c": {
+            "get": {
+                "description": "test get C",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "summary": "Get C",
+                "operationId": "get-c",
+                "responses": {
+                    "200": {
+                        "description": "ok",
+                        "schema": {
+                            "$ref": "#/definitions/data.C"
+                        }
+                    }
+                }
+            }
+        },
+        "/testapi/cembedded": {
+            "get": {
+                "description": "test get CEmbedded",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "summary": "Get CEmbedded",
+                "operationId": "get-cembedded",
+                "responses": {
+                    "200": {
+                        "description": "ok",
+                        "schema": {
+                            "$ref": "#/definitions/data.CEmbedded"
+                        }
+                    }
+                }
+            }
+        },
+        "/testapi/cplain": {
+            "get": {
+                "description": "test get CPlain",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "summary": "Get CPlain",
+                "operationId": "get-cplain",
+                "responses": {
+                    "200": {
+                        "description": "ok",
+                        "schema": {
+                            "$ref": "#/definitions/data.CPlain"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "data.C": {
+            "type": "object",
+            "properties": {
+                "a": {
+                    "$ref": "#/definitions/types.A"
+                },
+                "name": {
+                    "type": "string"
+                }
+            }
+        },
+        "data.CEmbedded": {
+            "type": "object",
+            "properties": {
+                "a_field": {
+                    "type": "string"
+                },
+                "name": {
+                    "type": "string"
+                }
+            }
+        },
+        "data.CPlain": {
+            "type": "object",
+            "properties": {
+                "a": {
+                    "$ref": "#/definitions/types.A"
+                },
+                "name": {
+                    "type": "string"
+                }
+            }
+        },
+        "types.A": {
+            "type": "object",
+            "properties": {
+                "a_field": {
+                    "type": "string"
+                }
+            }
+        }
+    }
+}

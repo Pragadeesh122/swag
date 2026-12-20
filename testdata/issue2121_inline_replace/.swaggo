@@ -1,0 +1,2 @@
+// replace structure A with structure B
+replace github.com/swaggo/swag/testdata/issue2121_inline_replace/types.A github.com/swaggo/swag/testdata/issue2121_inline_replace/types.B
